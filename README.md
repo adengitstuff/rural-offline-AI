@@ -1,4 +1,4 @@
-# Aiyo — help that travels by text
+# Aiyo — AI inference that can reach rural, offline people.
 
 Many people have smartphones but no reliable internet. This is becoming the new norm in rural areas. Households might have smartphones, and low-cost devices might reach hundreds of thousands of people in developing nations. However, millions of people are still offline, face unreliable internet or power grids, or otherwise don't have access to the internet at all, despite having their smartphone in-hand. Aiyo answers their questions anyway.
 
