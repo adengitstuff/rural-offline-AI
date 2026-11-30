@@ -1,6 +1,6 @@
 # Aiyo — help that travels by text
 
-Many people have phones but no reliable internet. Aiyo answers their questions anyway.
+Many people have smartphones but no reliable internet. This is becoming the new norm in rural areas. Households might have smartphones, and low-cost devices might reach hundreds of thousands of people in developing nations. However, millions of people are still offline, face unreliable internet or power grids, or otherwise don't have access to the internet at all, despite having their smartphone in-hand. Aiyo answers their questions anyway.
 
 - **On the device first.** Gemini Nano answers right away, for free, with no internet.
 - **Online when it can.** If Nano can't answer, the question goes to Gemini in the cloud. That includes a language Nano doesn't handle, current facts, or a professional's judgement.
