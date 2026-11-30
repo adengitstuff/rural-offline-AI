@@ -11,7 +11,7 @@ apps/android/android/
 apps/android/ios/
 apps/android/.expo/
 .DS_Store
-*.md
+RUNBOOK.md
 build/
 .gradle/
 *adminsdk*.json
