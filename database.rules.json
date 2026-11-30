@@ -1,0 +1,88 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "receivers": {
+      ".read": "auth != null",
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['alias', 'status', 'dailyLimit', 'lastSeen'])"
+      }
+    },
+    "private": {
+      ".read": false,
+      "phoneIndex": {
+        "$phone": {
+          ".write": "auth != null && (!data.exists() || data.val() === auth.uid) && (!newData.exists() || newData.val() === auth.uid)"
+        }
+      },
+      "numbers": {
+        "$digits": {
+          ".write": "auth != null && (!data.exists() || data.val() === auth.uid) && newData.val() === auth.uid"
+        }
+      },
+      "push": {
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid",
+          ".validate": "!newData.exists() || newData.isString()"
+        }
+      }
+    },
+    "net": {
+      "out": {
+        "$id": {
+          ".write": "auth != null && !data.exists() && newData.child('uid').val() === auth.uid",
+          ".validate": "newData.hasChildren(['uid', 'from', 'to', 'body', 'at']) && newData.child('body').isString() && newData.child('body').val().length <= 1600"
+        }
+      },
+      "in": {
+        "$uid": {
+          ".read": "auth != null && auth.uid === $uid",
+          "$id": {
+            ".write": "auth != null && auth.uid === $uid && !newData.exists()"
+          }
+        }
+      }
+    },
+    "learners": {
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "routes": {
+      ".read": false,
+      ".write": false
+    },
+    "requests": {
+      ".indexOn": [
+        "status",
+        "to"
+      ],
+      ".read": "auth != null && query.orderByChild === 'to' && query.equalTo === auth.uid",
+      "$rid": {
+        ".read": "auth != null && data.child('to').val() === auth.uid",
+        ".write": "auth != null && data.exists() && data.child('to').val() === auth.uid && newData.child('to').val() === auth.uid"
+      }
+    },
+    "replies": {
+      "$rid": {
+        ".read": "auth != null && root.child('requests/' + $rid + '/to').val() === auth.uid",
+        ".write": "auth != null && !data.exists() && root.child('requests/' + $rid + '/to').val() === auth.uid"
+      }
+    },
+    "profiles": {
+      "$anon": {
+        ".read": "auth != null",
+        ".write": false
+      }
+    },
+    "accepted": {
+      "$uid": {
+        "$anon": {
+          ".write": "auth != null && auth.uid === $uid",
+          ".validate": "!newData.exists() || newData.val() === true"
+        }
+      }
+    }
+  }
+}

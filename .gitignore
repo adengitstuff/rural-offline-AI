@@ -1,0 +1,17 @@
+node_modules/
+dist/
+lib/
+.env
+.env.local
+*.log
+service-account*.json
+apps/functions/src/shared/
+apps/android/src/shared/
+apps/android/android/
+apps/android/ios/
+apps/android/.expo/
+.DS_Store
+*.md
+build/
+.gradle/
+*adminsdk*.json

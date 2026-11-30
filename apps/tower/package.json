@@ -1,0 +1,16 @@
+{
+  "name": "sathi-tower",
+  "private": true,
+  "type": "module",
+  "description": "Runs the Aiyo relay on a laptop next to the Android emulator (plays the cell tower).",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --import tsx src/tower.ts",
+    "offline": "node --env-file-if-exists=.env --import tsx src/tower.ts --no-adb",
+    "ask": "node --env-file-if-exists=.env --import tsx src/ask.ts",
+    "seed": "node --env-file-if-exists=.env --import tsx src/seed.ts"
+  },
+  "dependencies": {
+    "firebase-admin": "14.5.1",
+    "tsx": "^4.23.15"
+  }
+}

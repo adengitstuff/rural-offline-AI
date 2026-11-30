@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Aiyo",
+    "slug": "aios",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["android"],
+    "android": {
+      "package": "app.sathi.sender",
+      "permissions": ["android.permission.SEND_SMS", "android.permission.RECEIVE_SMS"],
+      "adaptiveIcon": { "backgroundColor": "#1F5F9E" }
+    }
+  }
+}

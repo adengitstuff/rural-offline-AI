@@ -1,0 +1,42 @@
+import { StyleSheet } from "react-native";
+
+export const c = {
+  bg: "#FBFAF7",
+  surface: "#FFFFFF",
+  sunk: "#F4F2EC",
+  ink: "#1B1F24",
+  ink2: "#5B616B",
+  ink3: "#8A9099",
+  line: "#E7E4DD",
+  accent: "#1F5F9E",
+  accentInk: "#184B7D",
+  accentSoft: "#E6EEF8",
+  saffron: "#E8A13A",
+  saffronSoft: "#FCF1DE",
+  saffronInk: "#7A4D0C",
+  danger: "#B42318",
+  dangerSoft: "#FDECEA",
+};
+
+export const s = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: c.bg },
+  pad: { padding: 16, gap: 14 },
+  h1: { fontSize: 24, fontWeight: "700", color: c.ink, letterSpacing: -0.3 },
+  h2: { fontSize: 17, fontWeight: "700", color: c.ink },
+  body: { fontSize: 16, color: c.ink, lineHeight: 22 },
+  muted: { fontSize: 14, color: c.ink2, lineHeight: 20 },
+  small: { fontSize: 12, color: c.ink2 },
+  card: { backgroundColor: c.surface, borderRadius: 16, borderWidth: 1, borderColor: c.line, padding: 16, gap: 10 },
+  input: { borderWidth: 1, borderColor: c.line, borderRadius: 12, backgroundColor: c.surface, paddingHorizontal: 14, paddingVertical: 10, fontSize: 16, color: c.ink, minHeight: 46 },
+  row: { flexDirection: "row", alignItems: "center", gap: 8 },
+  chip: { paddingHorizontal: 12, paddingVertical: 7, borderRadius: 999, borderWidth: 1, borderColor: c.line, backgroundColor: c.surface },
+  chipOn: { backgroundColor: c.accentSoft, borderColor: c.accent },
+  chipText: { fontSize: 14, color: c.ink },
+  chipTextOn: { color: c.accentInk, fontWeight: "600" },
+  btn: { height: 46, borderRadius: 999, paddingHorizontal: 18, alignItems: "center", justifyContent: "center", backgroundColor: c.accent },
+  btnText: { color: "#fff", fontSize: 15, fontWeight: "600" },
+  btnGhost: { height: 40, borderRadius: 999, paddingHorizontal: 14, alignItems: "center", justifyContent: "center", borderWidth: 1, borderColor: c.line, backgroundColor: c.surface },
+  btnGhostText: { color: c.ink, fontSize: 14, fontWeight: "600" },
+  label: { fontSize: 15, fontWeight: "600", color: c.ink },
+  mono: { fontFamily: "monospace", fontSize: 12, color: c.ink, lineHeight: 18 },
+});

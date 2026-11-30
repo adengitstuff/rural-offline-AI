@@ -1,0 +1,31 @@
+{
+  "name": "sathi",
+  "private": true,
+  "description": "Aiyo \u2014 help that travels by text. Firebase AI Logic hybrid inference for places without reliable internet.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "check": "npm test && npm run typecheck && npm --prefix apps/web run build && npm --prefix apps/functions run build",
+    "sync": "node scripts/sync-shared.mjs",
+    "web": "npm --prefix apps/web run dev",
+    "web:build": "npm --prefix apps/web run build",
+    "tower": "npm --prefix apps/tower run start",
+    "ask": "npm --prefix apps/tower run ask --",
+    "seed": "npm --prefix apps/tower run seed",
+    "android": "npm run sync && npm --prefix apps/android run android",
+    "firebase": "npx -y firebase-tools@latest",
+    "deploy:rules": "npx -y firebase-tools@latest deploy --only database",
+    "deploy:web": "npm run web:build && npx -y firebase-tools@latest deploy --only hosting",
+    "deploy:functions": "npm run sync && npx -y firebase-tools@latest deploy --only functions",
+    "install:all": "npm install && npm --prefix apps/web install && npm --prefix apps/tower install && npm --prefix apps/functions install && npm --prefix apps/android install"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "firebase-admin": "^14.5.1",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

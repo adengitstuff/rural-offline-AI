@@ -1,0 +1,25 @@
+{
+  "name": "sathi-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "firebase": "13.4.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sathi": "file:../..",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "sathi-functions",
+  "private": true,
+  "main": "lib/index.js",
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "sync": "node ../../scripts/sync-shared.mjs",
+    "build": "npm run sync && tsc -p tsconfig.json",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "logs": "firebase functions:log"
+  },
+  "dependencies": {
+    "firebase-admin": "14.5.1",
+    "firebase-functions": "7.4.0",
+    "sathi": "file:../..",
+    "twilio": "6.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
