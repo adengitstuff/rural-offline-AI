@@ -2,11 +2,6 @@
 
 Millions of people in developing areas today have smartphones but no reliable internet. This is becoming the new norm in rural areas. Households might have smartphones, and low-cost devices might reach hundreds of thousands of people in developing nations. However, millions of people are still offline, face unreliable internet or power grids, or otherwise don't have access to the internet at all, despite having their smartphone in-hand. Aiyo answers their questions anyway.
 
-<img width="567" height="918" alt="ANDROID - 1" src="https://github.com/user-attachments/assets/d78da06c-692c-44c8-8f34-357634ad52aa" />
-
-<img width="1901" height="1035" alt="2" src="https://github.com/user-attachments/assets/109db9e0-f228-4a2f-a0ed-e0b196f1383c" />
-
-<img width="1917" height="1069" alt="3 5 - education - lessons - DOWNLOADING" src="https://github.com/user-attachments/assets/a99768e5-6195-4e3c-b5e9-2078aaf3f287" />
 
 - **On the device first.** Gemini Nano answers right away, for free, with no internet.
 - **Online when it can.** If Nano can't answer, the question goes to Gemini in the cloud. That includes a language Nano doesn't handle, current facts, or a professional's judgement.
